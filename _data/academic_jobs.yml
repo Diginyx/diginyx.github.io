@@ -6,7 +6,7 @@
   description: |
     Supervised by Dr. Joyce Chai.
 
-    **ReMI: A Conversational Robot to Elicit Resilience Reflection** (under review at HRI 2027, co-first author)
+    **ReMI: A Conversational Robot to Elicit Resilience Reflection** (HRI 2027, co-first author)
 
     - Designed and built an embodied conversational robot that encourages individuals living with cognitive decline to reflect on their resilience, co-designed with 10 dementia experts and 14 people with cognitive impairment
     - Developed a structured dialogue manager that steps through rapport-building, challenges, and resilience reflection phases; blinded raters scored its pacing above end-to-end LLM prompting in 35 of 40 simulated conversations
