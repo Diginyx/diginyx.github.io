@@ -30,7 +30,7 @@ Prior to joining the University of Michigan, I graduated from Boise State Univer
 
 # 📝 Publications
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">HRI 2027</div><img class='clickable-image' src='images/papers/ReMI.png' alt="ReMI system overview" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">HRI 2027</div><img class='clickable-image' src='images/papers/ReMI.png' alt="ReMI dialogue manager phases" width="100%"></div></div>
 <div class='paper-box-text'>
 <div class="bib-title">Robot to Elicit Resilience Reflection for Individuals Living with Cognitive Decline</div>
 <div class="bib-authors">Long-Jing Hsu*, <u>Josue Torres-Fonseca</u>*, Janice Bays, Joyce Chai, and Patricia Alves-Oliveira</div>
