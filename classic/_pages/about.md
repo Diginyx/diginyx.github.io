@@ -35,6 +35,9 @@ Prior to joining the University of Michigan, I graduated from Boise State Univer
 <div class="bib-title">Robot to Elicit Resilience Reflection for Individuals Living with Cognitive Decline</div>
 <div class="bib-authors">Long-Jing Hsu*, <u>Josue Torres-Fonseca</u>*, Janice Bays, Joyce Chai, and Patricia Alves-Oliveira</div>
 <div class="bib-venue">ACM/IEEE International Conference on Human-Robot Interaction (HRI) 2027 · Santa Clara, CA · *Equal contribution</div>
+<div class="pub-links">
+<a class="pub-btn" href="https://arxiv.org/abs/2612.02262" target="_blank"><ion-icon name="document-outline"></ion-icon> Preprint</a>
+</div>
 </div>
 </div>
 
